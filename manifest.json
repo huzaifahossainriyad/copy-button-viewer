@@ -1,0 +1,9 @@
+{
+  "identifier": "copy-button-viewer",
+  "name": "Copy Button Viewer",
+  "content_type": "SN|Component",
+  "area": "editor-stack",
+  "version": "1.0.0",
+  "url": "index.html",
+  "description": "Display text with a copy button."
+}
